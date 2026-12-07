@@ -1,0 +1,15 @@
+[Unit]
+Description=Jetlink status on the case OLED
+After=jetlink-server.service network.target
+
+[Service]
+Type=simple
+User=alexw
+# i2c: the display; adm: jetlink-server's journal
+SupplementaryGroups=i2c adm
+ExecStart=/usr/bin/python3 /home/alexw/jetlink-oled/jetlink_oled.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
