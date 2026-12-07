@@ -1,4 +1,4 @@
- # JetDisplay
+# JetDisplay
 
 Status display for a Jetson Orin Nano running [Jetlink](https://github.com/zoompilot/jetlink), shown on the 0.96" 128×64 OLED of the [ROBOCO Panini case](https://roboco.tw/paniniwh).
 
